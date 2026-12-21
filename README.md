@@ -65,6 +65,12 @@ orch-dir generate               # regenerate this README
 
 🟢 open source (license shown) · 🔃 source-available · 🔒 proprietary.
 
+## Related Multi-Silo Org Brain and Agent Discovery
+
+- **Org Brain Memory for Orchestrated Pipelines**: Pair DAG and durable workflow engines with local hybrid vector + graph workspace memory via [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) and continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
+- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+
 ## Contributing
 
 Add or correct an entry in [`data.py`](data.py), run `python main.py generate`, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Keep the focus on workflow orchestrators; record the EXACT license; omit anything you can't verify.
