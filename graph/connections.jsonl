@@ -1,0 +1,23 @@
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:apache/airflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:argoproj/argo-workflows", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:dagster-io/dagster", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:flyteorg/flyte", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:kedro-org/kedro", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:kestra-io/kestra", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:mage-ai/mage-ai", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:netflix/metaflow", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:prefecthq/prefect", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:spotify/luigi", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:temporalio/temporal", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:windmill-labs/windmill", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "to": "github:zenml-io/zenml", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/README.md#legend", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/README.md#related-multi-silo-org-brain-and-agent-discovery", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/data.py", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/main.py", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/report.py", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/workflow-orchestration-directory/tests", "to": "github:Amarel-Taylor-Scott/workflow-orchestration-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
